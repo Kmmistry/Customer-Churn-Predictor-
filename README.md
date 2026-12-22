@@ -20,3 +20,6 @@ python train.py
 
 # 4. Launch the web app
 streamlit run app.py
+
+![Alt text describing the image](C:\Users\vishw\telco-churn-predictor\1.png)
+![Alt text describing the image](C:\Users\vishw\telco-churn-predictor\2.png)
